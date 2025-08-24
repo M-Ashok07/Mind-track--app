@@ -1,0 +1,12 @@
+version: 0.0
+os: linux
+
+files:
+  - source: /
+    destination: /home/Project/Brain-Tasks-App
+
+hooks:
+  AfterInstall:
+    - location: deploy-to-eks.sh
+      timeout: 300
+      runas: root
