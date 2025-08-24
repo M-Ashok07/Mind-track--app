@@ -15,7 +15,7 @@ phases:
       - echo Logging in to Amazon ECR...
       - aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin $REPOSITORY_URI
       - echo Ensure EKS config is set
-      - aws eks update-kubeconfig --region ap-south-1 --name brain-tasks-cluster-1
+      - aws eks update-kubeconfig --region ap-south-1 --name brain-tasks-cluster-2
   build:
     commands:
       - echo Build started on `date`
